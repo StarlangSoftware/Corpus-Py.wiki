@@ -3,24 +3,24 @@
 
 ## Corpus
 
-Bir derlemi hafızaya atmak için
+To store a corpus in memory
 
 	a = Corpus("derlem.txt")
 
-Bu derlem eğer noktalarla bölünmüş fakat cümlelere bölünmemiş ise
+If this corpus is split with dots but not in sentences
 
 	Corpus(self, fileName=None, splitterOrChecker=None)
 
-Derlemdeki cümle sayısı
+The number of sentences in the corpus
 
 	sentenceCount(self) -> int
 
-Derlemdeki i. cümle ise
+To get ith sentence in the corpus
 
 	getSentence(self, index: int) -> Sentence
 
 ## TurkishSplitter
 
-Türkçe . kurallarına göre cümlelere ayırmak için TurkishSplitter sınıfı kullanılır.
+TurkishSplitter class is used to split the text into sentences in accordance with the . rules of Turkish.
 
 	split(self, line: str) -> list
